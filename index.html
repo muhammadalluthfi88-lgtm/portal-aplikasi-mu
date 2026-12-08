@@ -33,7 +33,8 @@
     .card h3{font-size:19px;margin:20px 0 7px}.card p{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 20px}
     .open{margin-top:auto;text-decoration:none;display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:12px;color:white;font-size:13px;font-weight:700;background:var(--navy);transition:filter .2s}
     .sma .open{background:#5c4410}.open:hover{filter:brightness(1.12)}.arrow{font-size:18px}
-    .install{display:none;border:1px solid #e6d6a6;background:#fff;color:var(--navy);font-weight:700;border-radius:12px;padding:10px 14px;cursor:pointer;font-size:12px}
+    .install{display:none;border:1px solid #c62828;background:#c62828;color:#fff;font-weight:700;border-radius:12px;padding:10px 14px;cursor:pointer;font-size:12px;box-shadow:0 4px 12px #c6282833}
+    .install:hover{background:#b71c1c;border-color:#b71c1c}
     .install.show{display:block}
     .foot{border-top:1px solid var(--line);padding:20px 0;color:#9a8a63;text-align:center;font-size:11px}
     .note{margin-top:20px;background:#f7efd6;border:1px solid #ecdcae;border-radius:14px;padding:14px 16px;color:#6b5522;font-size:12px;line-height:1.6}
@@ -57,7 +58,7 @@
     .pwa-msg.show{display:block}
     .pwa-actions{display:flex;gap:10px;padding:14px 22px 22px}
     .pwa-btn{flex:1;border-radius:12px;padding:13px 14px;font-size:13px;font-weight:700;cursor:pointer;border:1px solid transparent}
-    .pwa-primary{background:var(--navy);color:#fff}.pwa-primary:hover{filter:brightness(1.12)}
+    .pwa-primary{background:#c62828;color:#fff;box-shadow:0 4px 12px #c6282833}.pwa-primary:hover{background:#b71c1c}
     .pwa-ghost{background:#fff;color:#7a6a48;border-color:#e6d6a6}.pwa-ghost:hover{background:#fcf8ec}
     @media(max-width:420px){.pwa-actions{flex-direction:column-reverse}}
     @media(max-width:650px){header{padding:26px 0 22px}.grid{grid-template-columns:1fr}.card{min-height:205px;padding:19px}.section-head{align-items:start;flex-direction:column}}
@@ -140,8 +141,8 @@
 </div>
 <script>
   // GANTI kedua alamat di bawah ini dengan URL Web App E-Rapor yang sebenarnya.
-  const URL_ERAPOR_SMP = "https://script.google.com/macros/s/AKfycbyuEAzmjeuimtLA7va4MKz-pBstx57DegMwmVudgdJ1aOTUB43Z1x_7rZXcbukxLlBxbw/exec";
-  const URL_ERAPOR_SMA = "https://script.google.com/macros/s/AKfycbyw22KmqnQFaLFt__4EXxixHpS3j_AMQYcBprsYFpHsqWqw5W0McmZuUS_5lAEAWdpM/exec";
+  const URL_ERAPOR_SMP = "GANTI_DENGAN_URL_ERAPOR_SMP";
+  const URL_ERAPOR_SMA = "GANTI_DENGAN_URL_ERAPOR_SMA";
   document.getElementById("year").textContent = new Date().getFullYear();
   function setAppLink(id,url,label){
     const a=document.getElementById(id);
